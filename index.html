@@ -140,7 +140,7 @@
       <div style="display: flex; gap: 15px;">
         <div style="flex: 1;">
           <label>Data (Seg a Sáb):</label>
-          <input type="date" id="data" min="2026-12-09" max="2026-12-09" value="2026-12-09" onchange="validarDataUnica(this)">
+          <input type="date" id="data" min="2026-12-12" max="2026-12-12" value="2026-12-12" onchange="validarDataUnica(this)">
         </div>
         <div style="flex: 1;">
           <label>Horário:</label>
@@ -168,7 +168,7 @@
     <div style="background: rgba(0,0,0,0.2); padding: 20px; border-radius: 15px; border: 1px solid var(--primary-blue);">
       <p style="margin: 0; font-size: 0.8rem; text-transform: uppercase; color: var(--primary-blue);">Reserva de Horário Profissional</p>
       <p style="font-size: 1.2rem; font-weight: bold; margin: 5px 0;">Checkout Seguro Nubank</p>
-      <a href="https://checkout.nubank.com.br/DQLSR5PTAC5pxtby" target="_blank" style="text-decoration: none;">
+      <a href="https://checkout.nubank.com.br/SZE7hguQer5pxtby" target="_blank" style="text-decoration: none;">
         <button class="btn" style="background: #820ad1; margin-top: 10px;">Efetuar Pagamento Agora</button>
       </a>
     </div>
@@ -218,10 +218,10 @@
   }
 
   function validarDataUnica(input) {
-  const dataCerta = "2026-12-09";
+  const dataCerta = "2026-12-12";
   if (input.value !== dataCerta) {
     input.value = dataCerta;
-    alert("Atenção: Apenas o dia 09/12/2026 está disponível para agendamento.");
+    alert("Atenção: Apenas o dia 12/12/2026 está disponível para agendamento.");
   }
 }
 
@@ -229,7 +229,7 @@
 document.addEventListener("DOMContentLoaded", function() {
   const campoData = document.getElementById("data");
   if (campoData) {
-    campoData.value = "2026-12-09";
+    campoData.value = "2026-12-12";
   }
 });
 
